@@ -1,0 +1,29 @@
+Internet
+   │
+[ Modem ]
+   │
+[ Router ]
+   │
+[ DNS Sinkhole / Main DNS Server ]
+   │
+   ├── Wi-Fi Devices
+   │        ├── Smartphones
+   │        ├── Laptops
+   │        ├── Smart Home Devices
+   │        └── Tablets
+   │
+   └── [ Switch ]
+            ├── PC
+            ├── TV
+            ├── Game Console #1
+            ├── Game Console #2
+            ├── Streaming Devices
+            └── Other Wired Devices
+
+Things to Add
+-Firewall
+-Domain Controller
+	|--Join PC to it
+	|--Make a network File Share
+-Make a NAS
+-Make a Honeypot
